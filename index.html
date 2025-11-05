@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mays Portfolio</title>
+    <link rel="stylesheet" href="Style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/jpg" href="logo.jpg">
+</head>
+
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo-section">
+                <img src="logo.jpg" alt="mays Logo" class="logo-img">
+                <h1 class="logo">mays</h1>
+            </div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <section id="home" class="home-section container">
+    <div class="home-content">
+        <h2>Welcome, I'm Mays Thwaib</h2>
+        <h3 class="animated-text">Frontend Developer & Web Designer</h3>
+
+        <div class="home-logo animated-logo">
+            <img src="mylogo.png" alt="Mays Logo">
+        </div>
+    </div>
+</section>
+
+    <section id="about" class="container">
+        <h2>About me</h2>
+        <div class="about-flex">
+            <div class="about-text">
+                <p>
+     I'm a third-year Software Engineering student at Bethlehem University, specializing in web development, database systems, and smart technologies.  
+                I have experience working on university projects that enhanced my coding, problem-solving, and design skills.  
+                I love turning ideas into functional software solutions and aim to become a full-stack developer contributing to innovative, user-centered digital products.
+
+                </p>
+                
+            </div>
+          
+        </div>
+    </section>
+
+    <section id="skills" class="container">
+        <h2>My Skills</h2>
+        <div class="skills-grid">
+            <div class="card">
+                <img src="html.png" alt="HTML ">
+                <h3>HTML5 </h3>
+                <p>Building clean and structured web pages with semantic HTML.</p>
+            </div>
+            <div class="card">
+                <img src="csss.jpg" alt="Flexbox & Grid Icon">
+                <h3>CSS3</h3>
+                <p>Designing responsive and visually appealing layouts with modern CSS</p>
+            </div>
+            <div class="card">
+                <img src="javascript2.png" alt="JavaScript Icon">
+                <h3>JavaScript</h3>
+                <p>Bringing websites to life through interactivity and dynamic behavior.</p>
+            </div>
+            <div class="card">
+                <img src="UIUX.jpg" alt="UIUX.jpj">
+                <h3>UI/UX Design</h3>
+                <p>CDesigning smooth, user-friendly interfaces that feel natural and engaging..</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="card">
+            <img src="to do list.jpg" alt="To-Do List App">
+            <h3>To-Do List App</h3>
+            <p>A simple web app that allows users to add, mark, and delete daily tasks. Built using HTML, CSS, and JavaScript to practice dynamic interaction and DOM manipulation.</p>
+            <a href="#" target="_blank"></a>
+        </div>
+
+             <div class="card">
+            <img src="book.jpg" alt="Online Library Management System">
+            <h3>Online Library Management System</h3>
+            <p>A digital system to manage books, borrowing, and student records with full CRUD functionality. It simulates a real-world library database application.</p>
+            <a href="#" target="_blank"></a>
+        </div>
+
+   <div class="card">
+            <img src="bmi-body-mass-index-feminine-260nw-1495677254.webp" alt="BMI Calculator">
+            <h3>BMI Calculator</h3>
+            <p>A health-focused web tool that calculates Body Mass Index based on user input for height and weight. It combines logical JavaScript functions with clean CSS design.</p>
+            <a href="#" target="_blank"></a>
+        </div>
+
+   <div class="card">
+            <img src="tic tac.jpg" alt="Tic Tac Toe Game">
+            <h3>Tic-Tac-Toe Game</h3>
+            <p>A classic 3x3 two-player game developed with JavaScript. Players take turns placing Xs and Os, and the game detects wins and draws automatically.</p>
+            <a href="#" target="_blank"></a>
+        </div>
+
+
+
+        </div>
+<section id="contact" class="container">
+  <h2>Let’s Create Together</h2>
+  <p class="contact-tagline">Big ideas start with a simple message — yours.</p>
+
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <input type="text" placeholder="Subject / Project Inquiry" required>
+    <textarea rows="5" placeholder="Tell me about your project..." required></textarea>
+    <button type="submit" class="button primary hero-button">Send Message</button>
+  </form>
+
+  <div class="contact-grid">
+    <div class="contact-item"> 
+      <img src="GitHub-Logo.png" alt="GitHub Icon"> 
+      <h3>GitHub</h3> 
+      <p><a href="https://github.com/maysthwaib" target="_blank">https://github.com/maysthwaib</a></p> 
+    </div>   
+
+    <div class="contact-item">
+      <img src="email.jpg" alt="Email Icon">
+      <h3>Email</h3>
+      <p><a href="mailto:maysthwaib@gmail.com">maysthwaib@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+ <footer>
+    <div class="container">
+        <p>© 2025 Mays Thwaib. All rights reserved.</p>
+    </div>
+</footer>
+<script>
+    const cards = document.querySelectorAll('.card');
+
+    const revealCards = () => {
+        const windowHeight = window.innerHeight;
+        cards.forEach(card => {
+            const cardTop = card.getBoundingClientRect().top;
+            if(cardTop < windowHeight - 100){
+                card.classList.add('show');
+            }
+        });
+    }
+
+    window.addEventListener('scroll', revealCards);
+    window.addEventListener('load', revealCards);
+</script>
+
+</body>
+</html>
